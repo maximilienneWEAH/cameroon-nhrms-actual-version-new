@@ -1,0 +1,12 @@
+{
+  "name": "Remix: Cameroon NHRMS",
+  "description": "National Health Records Management System for Cameroon, featuring secure health wallets, multi-role clinical dashboards, Ministry of Health epidemiology charts, and a Gemini-powered medical chat assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
